@@ -359,6 +359,7 @@ export class AppFrontendUpgradeComponent implements OnInit, OnDestroy {
     this.buildGenerationStatus = null;
     this.buildGenerationExecutionId = null;
     this.buildGenerationLogs = '';
+    this.buildGenerationArtifactPath = '';
     this.upgradeForm.patchValue({ buildLocation: '' });
 
     const releaseTag = this.buildGenerationForm.get('releaseTag')?.value;
